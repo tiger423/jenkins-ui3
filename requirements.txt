@@ -1,0 +1,13 @@
+# Legacy Streamlit (keeping for reference during migration)
+streamlit==1.28.1
+
+# Core dependencies
+requests==2.31.0
+
+# FastAPI Backend
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Additional utilities
+pydantic==2.5.0
